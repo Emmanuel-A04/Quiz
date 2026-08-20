@@ -37,4 +37,3 @@ Or simply open `index.html` directly in a modern browser (Chrome/Edge recommende
 4. Use the mixer sliders to adjust volume, pan, reverb, and delay per track
 5. Select two or more tracks and click **Merge** to combine them into a single downloadable WAV file
 
-## Project Structure
