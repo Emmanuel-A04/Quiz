@@ -37,3 +37,18 @@ Or simply open `index.html` directly in a modern browser (Chrome/Edge recommende
 4. Use the mixer sliders to adjust volume, pan, reverb, and delay per track
 5. Select two or more tracks and click **Merge** to combine them into a single downloadable WAV file
 
+   ## Prerequisites
+
+No installations required to run it — just a modern browser with Web Audio API support (Chrome or Edge recommended for the most reliable spectrogram rendering).
+
+To run locally with live-reload during development:
+1. Install [VS Code](https://code.visualstudio.com/)
+2. Install the **Live Server** extension (Extensions icon → search "Live Server" → Install)
+3. Open this project's folder in VS Code
+4. Right-click `index.html` → **Open with Live Server**
+
+## Notes
+
+- WaveSurfer.js and Tailwind CSS are loaded via CDN in `index.html` (through an `importmap` and a `<script>` tag), so an internet connection is required the first time the page loads — there's nothing to `npm install` locally.
+- Audio files are imported at runtime via drag-and-drop or the file picker; none are bundled with the repo, so bring your own WAV/MP3/OGG/FLAC files to test with.
+
